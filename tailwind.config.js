@@ -6,8 +6,11 @@ export default {
   ],
   theme: {
     extend: {
+      gridTemplateColumns: {
+        auto: "repeat(auto-fill, minmax(200px, 1fr))",
+      },
       colors: {
-        'primary': "#5f2ee5",
+        primary: "#5F6FFF",   // ✅ Needed for Header background
       },
     },
   },

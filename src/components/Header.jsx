@@ -17,7 +17,7 @@ const Header = () => {
 
           <div>
             <h1 className="text-white text-4xl md:text-5xl font-bold leading-tight">
-              Book Appointment <br /> With Trusted Doctors
+              Book Online Consultation <br /> With Trusted Doctors
             </h1>
 
             <div className="flex items-center gap-3 mt-6">
